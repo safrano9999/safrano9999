@@ -38,11 +38,11 @@
 | 🧙 [safrano9999-nathanmtg](https://github.com/safrano9999/safrano9999-nathanmtg) | Commander deck analysis and public deck lookup. | — |
 | 🌉 [safrano9999-supergateway-multi](https://github.com/safrano9999/safrano9999-supergateway-multi) | Supergateway with bearer-specific MCP sessions. | — |
 | 🐦 [thunderbird-mcp](https://github.com/safrano9999/thunderbird-mcp) | Thunderbird extension and MCP bridge for mail and calendars. | — |
-| 📦 [thunderbird-mcp-image](https://github.com/safrano9999/thunderbird-mcp-image) | Thunderbird desktop image with the MCP extension and bridge. | — |
+| 📦 [thunderbird-mcp-image](https://github.com/safrano9999/thunderbird-mcp-image) | Thunderbird desktop image with the MCP extension and bridge. | [Docker Image](https://github.com/users/safrano9999/packages/container/package/thunderbird-mcp-alpine) |
 | 🗺️ [waze-mcp-upstream](https://github.com/safrano9999/waze-mcp-upstream) | Upstream fork with Waze routing and geocoding fixes. | — |
 | 🚗 [waze-mcp](https://github.com/safrano9999/waze-mcp) | Waze routing tools served over Streamable HTTP. | — |
 | 🚂 [litellm](https://github.com/safrano9999/litellm) | LiteLLM fork for upstream contributions. | — |
-| 🦙 [vikunja-safrano9999](https://github.com/safrano9999/vikunja-safrano9999) | Vikunja with scoped MCP review tools, attachment transfer, and a live task cursor. | [Linux binaries](https://github.com/safrano9999/vikunja-safrano9999/releases/tag/v2.8.0-safrano.2026.12.1) |
+| 🦙 [vikunja-safrano9999](https://github.com/safrano9999/vikunja-safrano9999) | Vikunja with scoped MCP review tools, attachment transfer, and a live task cursor. | [Linux binaries](https://github.com/safrano9999/vikunja-safrano9999/releases/tag/v2.8.0-safrano.2026.12.1) · [Docker Image](https://github.com/users/safrano9999/packages/container/package/vikunja-safrano9999) |
 
 ## Extensions
 
