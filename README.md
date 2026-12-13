@@ -27,7 +27,7 @@
 | [duengerrechner](https://github.com/safrano9999/duengerrechner) | Mineral fertilizer calculator and MCP tools. | [Docker Image](https://github.com/users/safrano9999/packages/container/package/duengerrechner) · [ZIP](https://github.com/safrano9999/duengerrechner/releases/download/latest/duengerrechner-examplefiles.zip) |
 | [fin-data-mcp-safrano9999](https://github.com/safrano9999/fin-data-mcp-safrano9999) | Serve financial data tools over Streamable HTTP. | — |
 | [goaccess-safrano9999](https://github.com/safrano9999/goaccess-safrano9999) | GoAccess reporting with Cloudflare log ingestion. | — |
-| [safrano9999-hibiscus](https://github.com/safrano9999/safrano9999-hibiscus) | Hibiscus banking server and standalone XML-RPC MCP bridge. | [Server image](https://github.com/users/safrano9999/packages/container/package/safrano9999-hibiscus) · [MCP image](https://github.com/users/safrano9999/packages/container/package/hibiscus-mcp) · [ZIP](https://github.com/safrano9999/safrano9999-hibiscus/releases/download/latest/HIBISCUS-FEDORA45-examplefiles.zip) |
+| [safrano9999-hibiscus](https://github.com/safrano9999/safrano9999-hibiscus) | Hibiscus banking server and standalone XML-RPC MCP bridge. | [Server image](https://github.com/users/safrano9999/packages/container/package/safrano9999-hibiscus) · [MCP image](https://github.com/users/safrano9999/packages/container/package/hibiscus-mcp) · [ZIP](https://github.com/safrano9999/safrano9999-hibiscus/releases/download/HIBISCUS_MCP/latest/HIBISCUS_MCP-examplefiles.zip) |
 | [mylpg-safrano9999](https://github.com/safrano9999/mylpg-safrano9999) | Find LPG stations and query archived station data. | — |
 | [owntracks-location-mcp-safrano9999](https://github.com/safrano9999/owntracks-location-mcp-safrano9999) | OwnTracks location receiver with device-scoped MCP access. | [ZIP](https://github.com/safrano9999/owntracks-location-mcp-safrano9999/releases/download/latest/owntracks-location-mcp-safrano9999-examplefiles.zip) |
 | [PaperlessMCP](https://github.com/safrano9999/PaperlessMCP) | Search and manage Paperless-ngx documents through MCP. | [Docker Image](https://github.com/users/safrano9999/packages/container/package/paperlessmcp) |
@@ -42,7 +42,7 @@
 | [waze-mcp-upstream](https://github.com/safrano9999/waze-mcp-upstream) | Upstream fork with Waze routing and geocoding fixes. | — |
 | [waze-mcp](https://github.com/safrano9999/waze-mcp) | Waze routing tools served over Streamable HTTP. | — |
 | [litellm](https://github.com/safrano9999/litellm) | LiteLLM fork for upstream contributions. | — |
-| [vikunja-safrano9999](https://github.com/safrano9999/vikunja-safrano9999) | Vikunja with scoped MCP review tools, attachment transfer, and a live task cursor. | — |
+| [vikunja-safrano9999](https://github.com/safrano9999/vikunja-safrano9999) | Vikunja with scoped MCP review tools, attachment transfer, and a live task cursor. | [Linux binaries](https://github.com/safrano9999/vikunja-safrano9999/releases/tag/v2.8.0-safrano.2026.12.1) |
 
 ## Extensions
 
