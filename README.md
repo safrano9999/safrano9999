@@ -17,7 +17,7 @@
 | [mediatranscript](https://github.com/safrano9999/mediatranscript) | Transcribe linked audio and video through MCP. | [Release](https://github.com/safrano9999/mediatranscript/releases/tag/2026.11.1) |
 | [PV_D-A-CH](https://github.com/safrano9999/PV_D-A-CH) | Photovoltaic data pipeline and web interface for Germany, Austria, and Switzerland. | [ZIP](https://github.com/safrano9999/PV_D-A-CH/releases/download/latest/PV_D-A-CH-examplefiles.zip) |
 | [safrano9999-grokbot](https://github.com/safrano9999/safrano9999-grokbot) | Containerized Grok desktop on Fedora. | — |
-| [safrano9999-openclaw](https://github.com/safrano9999/safrano9999-openclaw) | OpenClaw extensions, skills, and deployment variants. | — |
+| [safrano9999-openclaw](https://github.com/safrano9999/safrano9999-openclaw) | OpenClaw extensions, skills, and deployment variants. | [Plugin ZIPs and runtime downloads](https://github.com/safrano9999/safrano9999-openclaw/releases) |
 
 ## Fork customisation and imagebuild
 
