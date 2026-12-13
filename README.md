@@ -24,7 +24,7 @@
 | Repository | Description | releases |
 |---|---|---|
 | 🖥️ [docker-baseimage-gui](https://github.com/safrano9999/docker-baseimage-gui) | Base image for graphical Linux applications over VNC or a browser. | — |
-| 🌱 [duengerrechner](https://github.com/safrano9999/duengerrechner) | Mineral fertilizer calculator and MCP tools. | [Docker Image](https://github.com/users/safrano9999/packages/container/package/duengerrechner) · [ZIP](https://github.com/safrano9999/duengerrechner/releases/download/latest/duengerrechner-examplefiles.zip) |
+| 🌱 [duengerrechner](https://github.com/safrano9999/duengerrechner) | Mineral fertilizer calculator and MCP tools. | [Docker Image](https://github.com/users/safrano9999/packages/container/package/duengerrechner) · [ZIP](https://github.com/safrano9999/duengerrechner/releases/download/latest/duengerrechner-examplefiles.zip) · [WebUI](https://safrano9999.github.io/duengerrechner/) · [MCP](https://duengerrechner.safrano9999.workers.dev/mcp) |
 | 📈 [fin-data-mcp-safrano9999](https://github.com/safrano9999/fin-data-mcp-safrano9999) | Serve financial data tools over Streamable HTTP. | — |
 | 📊 [goaccess-safrano9999](https://github.com/safrano9999/goaccess-safrano9999) | GoAccess reporting with Cloudflare log ingestion. | — |
 | 🌺 [safrano9999-hibiscus](https://github.com/safrano9999/safrano9999-hibiscus) | Hibiscus banking server and standalone XML-RPC MCP bridge. | [Server image](https://github.com/users/safrano9999/packages/container/package/safrano9999-hibiscus) · [MCP image](https://github.com/users/safrano9999/packages/container/package/hibiscus-mcp) · [ZIP](https://github.com/safrano9999/safrano9999-hibiscus/releases/download/HIBISCUS_MCP/latest/HIBISCUS_MCP-examplefiles.zip) |
