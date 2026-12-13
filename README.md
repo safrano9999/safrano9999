@@ -4,7 +4,7 @@
 
 | Repository | Description | releases |
 |---|---|---|
-| [CITADEL](https://github.com/safrano9999/CITADEL) | Discover and open services on a self-hosted dashboard. | [Docker Image](https://github.com/users/safrano9999/packages/container/package/citadel) · [ZIP](https://github.com/safrano9999/CITADEL/releases/download/untagged-cb603f046eeb086dd5aa/citadel-latest.zip) |
+| [CITADEL](https://github.com/safrano9999/CITADEL) | Discover and open services on a self-hosted dashboard. | [Docker Image](https://github.com/users/safrano9999/packages/container/package/citadel) · [ZIP](https://github.com/safrano9999/CITADEL/releases/download/2026.11.5/citadel-latest.zip) |
 | [CODEANALYST](https://github.com/safrano9999/CODEANALYST) | Find the external commands a codebase depends on. | [ZIP](https://github.com/safrano9999/CODEANALYST/releases/download/latest/CODEANALYST-examplefiles.zip) |
 | [JUGO](https://github.com/safrano9999/JUGO) | Language practice with real-time translation and text-to-speech. | [Docker Image](https://github.com/users/safrano9999/packages/container/package/jugo) · [ZIP](https://github.com/safrano9999/JUGO/releases/download/latest/JUGO-examplefiles.zip) |
 | [KIWIX_BRIDGE](https://github.com/safrano9999/KIWIX_BRIDGE) | Answer questions using a local Kiwix library. | [ZIP](https://github.com/safrano9999/KIWIX_BRIDGE/releases/download/latest/KIWIX_BRIDGE-examplefiles.zip) |
@@ -17,7 +17,7 @@
 | [mediatranscript](https://github.com/safrano9999/mediatranscript) | Transcribe linked audio and video through MCP. | [Release](https://github.com/safrano9999/mediatranscript/releases/tag/2026.11.1) |
 | [PV_D-A-CH](https://github.com/safrano9999/PV_D-A-CH) | Photovoltaic data pipeline and web interface for Germany, Austria, and Switzerland. | [ZIP](https://github.com/safrano9999/PV_D-A-CH/releases/download/latest/PV_D-A-CH-examplefiles.zip) |
 | [safrano9999-grokbot](https://github.com/safrano9999/safrano9999-grokbot) | Containerized Grok desktop on Fedora. | — |
-| [safrano9999-openclaw](https://github.com/safrano9999/safrano9999-openclaw) | OpenClaw extensions, skills, and deployment variants. | [Release](https://github.com/safrano9999/safrano9999-openclaw/releases/tag/untagged-770125bdaa84524d5a6e) |
+| [safrano9999-openclaw](https://github.com/safrano9999/safrano9999-openclaw) | OpenClaw extensions, skills, and deployment variants. | — |
 
 ## Fork customisation and imagebuild
 
@@ -42,6 +42,7 @@
 | [waze-mcp-upstream](https://github.com/safrano9999/waze-mcp-upstream) | Upstream fork with Waze routing and geocoding fixes. | — |
 | [waze-mcp](https://github.com/safrano9999/waze-mcp) | Waze routing tools served over Streamable HTTP. | — |
 | [litellm](https://github.com/safrano9999/litellm) | LiteLLM fork for upstream contributions. | — |
+| [vikunja-safrano9999](https://github.com/safrano9999/vikunja-safrano9999) | Vikunja with scoped MCP review tools, attachment transfer, and a live task cursor. | — |
 
 ## Extensions
 
